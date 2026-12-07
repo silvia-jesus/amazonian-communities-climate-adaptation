@@ -73,7 +73,7 @@ These files are made available to promote transparency, traceability, and reprod
 
 Users are encouraged to cite both the dataset and the associated scientific publication when reusing the data.
 
-**Dataset DOI:** [Insert Zenodo DOI]
+**Dataset DOI:** [10.5281/zenodo.24953585](https://doi.org/10.5281/zenodo.24953585)
 
 **Related GitHub repository:** [amazonian-communities-climate-adaptation](https://github.com/silvia-jesus/amazonian-communities-climate-adaptation)n
 
