@@ -21,7 +21,8 @@ This repository contains the following files:
 | `included_articles.xlsx` | Bibliographic information and extracted data from the studies included in the systematic review. |
 | `PRISMA_protocol.jpeg` | Flowchart illustrating the study identification, screening, eligibility assessment, and inclusion process. |
 | `SPIDER-framework.jpeg` | Diagram illustrating the five components of the SPIDER framework (Sample, Phenomenon of Interest, Design, Evaluation, and Research Type) and their application to the formulation of the systematic review research question and eligibility criteria. |
-| `variables_dictionary` | Description of the variables, analytical categories, and classification criteria used in the data extraction and analysis. |
+| `variables_dictionary.xlsx` | Description of the variables, analytical categories, and classification criteria used in the data extraction and analysis. |
+| `CODES.zip` | Collection of Python scripts used for data processing, analysis, and visualization of the systematic review data. |
 
 ## Literature search
 
