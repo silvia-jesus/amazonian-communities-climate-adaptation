@@ -75,12 +75,12 @@ Users are encouraged to cite both the dataset and the associated scientific publ
 
 **Dataset DOI:** [Insert Zenodo DOI]
 
-**Related GitHub repository:** [Insert GitHub repository URL]
+**Related GitHub repository:** [amazonian-communities-climate-adaptation](https://github.com/silvia-jesus/amazonian-communities-climate-adaptation)n
 
-**Associated publication:** [Insert full reference when available]
+**Associated publication:** Manuscript on climate change impacts and adaptation strategies in traditional Amazonian communities, currently under peer review.
 
 ## License
 
-[Insert the selected Creative Commons license and its corresponding link.]
+This repository's code is licensed under the [MIT License](https://opensource.org/license/mit).
 
 
