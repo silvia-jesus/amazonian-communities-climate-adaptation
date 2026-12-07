@@ -75,7 +75,7 @@ Users are encouraged to cite both the dataset and the associated scientific publ
 
 **Dataset DOI:** [10.5281/zenodo.24953585](https://doi.org/10.5281/zenodo.24953585)
 
-**Related GitHub repository:** [amazonian-communities-climate-adaptation](https://github.com/silvia-jesus/amazonian-communities-climate-adaptation)n
+**Related GitHub repository:** [amazonian-communities-climate-adaptation](https://github.com/silvia-jesus/amazonian-communities-climate-adaptation)
 
 **Associated publication:** Manuscript on climate change impacts and adaptation strategies in traditional Amazonian communities, currently under peer review.
 
