@@ -1,0 +1,98 @@
+# Data Dictionary
+## Systematic Review: Climate Change Adaptation in Amazonian Traditional Communities (2015–2024)
+
+### 1. Dataset description
+
+This dataset contains bibliographic information and extracted evidence from studies included in a systematic literature review on climate change impacts and adaptation strategies in traditional communities across the Amazon Basin.
+
+The spreadsheet is organized at the level of **records linking individual articles to identified impact and adaptation categories**. Therefore, an article may appear in multiple rows, sharing the same DOI, when it addresses more than one impact category, adaptation strategy category, or database.
+
+An article may also have been retrieved from both Scopus and SciELO. In such cases, the database records are retained to document the sources through which the article was identified.
+
+**Important analytical consideration:** repeated records do not represent independent articles. For the statistical and descriptive analyses, each article was considered individually, avoiding double counting of studies retrieved through multiple search results or associated with multiple thematic categories.
+
+The DOI is used as the primary reference for identifying and grouping records belonging to the same article.
+
+### 2. Variables and descriptions
+
+| Variable | Description | Data type | Allowed values / Coding rules |
+|---|---|---|---|
+| `ID` | Unique identifier assigned to each spreadsheet record. | Integer | Unique identifier for each row. |
+| `Impact category` | Thematic category representing the climate-related impacts identified or analyzed in the article. | Categorical | One or more of the predefined impact categories listed below. |
+| `Adaptation strategy category` | Thematic category representing the adaptation strategies described in the article in response to climate-related impacts. | Categorical | One or more of the predefined adaptation strategy categories listed below. |
+| `Class` | Broad analytical dimension used to classify adaptation strategies. | Categorical | Institutional; Physical; Social. |
+| `Article title` | Full title of the scientific article. | Text | Original article title. |
+| `Author(s)` | Author names as reported in the publication. | Text | Author names, preserving the publication's authorship information. |
+| `Year` | Year of publication. | Integer | Publication year (2015–2024). |
+| `DOI` | Digital Object Identifier of the scientific article. | Text | DOI associated with the publication. Used to identify and group records referring to the same article. |
+| `Database` | Bibliographic database through which the article was retrieved. | Categorical | Scopus; SciELO. |
+| `Keywords used` | Search terms associated with the retrieval of the article during the literature search. | Text | Search terms and/or search expressions used in the corresponding database query. |
+| `Summary of relevant findings` | Concise synthesis of the article's findings relevant to the review research question. | Text | Researcher-produced summary based on the selected article. |
+| `Methodology` | Description of the research design and methodological approaches adopted in the article. | Text | Methodological information reported in the original publication. |
+| `Impacts identified or analyzed` | Description of climate change impacts and extreme weather events affecting traditional communities, as identified or analyzed in the article. | Text | Extracted descriptions of impacts reported in the publication. |
+| `Adaptation strategies` | Description of adaptation strategies explicitly reported as responses to the identified climate-related impacts. | Text | Extracted descriptions of adaptation practices and responses reported in the publication. |
+
+### 3. Impact categories
+
+The `Impact category` variable uses the following thematic classification:
+
+| Category | Description |
+|---|---|
+| Conflicts and Dispute over Natural Resources | Conflicts and disputes involving access to, use, control, or management of natural resources in the context of climate-related pressures. |
+| Cultural Changes and Loss of Traditional Knowledge | Changes in cultural practices, traditional knowledge, and ways of life associated with climate-related impacts. |
+| Extreme Climatic Events and Associated Impacts | Impacts associated with extreme climatic events, including droughts, floods, wildfires, and other extreme weather conditions. |
+| Food Security and Production Loss | Impacts on food availability, food security, agricultural and fishing production, and traditional subsistence activities. |
+| Loss of Biodiversity and Ecosystem Services | Changes in biodiversity, ecosystem functioning, and ecosystem services relevant to traditional communities. |
+| Mental Health, Stress, and Displacements | Psychological and social consequences, including stress, distress, and displacement associated with climate-related impacts. |
+| Physical and Human Health | Impacts on human health and well-being associated with climate change and extreme weather events. |
+| Socioeconomic Vulnerability and Loss of Livelihoods | Impacts on income, economic activities, livelihoods, and the socioeconomic conditions of traditional communities. |
+| Water Security and Scarcity | Changes in water availability, access, quality, and security. |
+
+### 4. Adaptation strategy categories
+
+The `Adaptation strategy category` variable uses the following thematic classification:
+
+| Category | Description |
+|---|---|
+| Conservation, Sustainable Management, and Ecosystem Services | Strategies involving biodiversity conservation, sustainable resource management, and the maintenance or restoration of ecosystem services. |
+| Economic Diversification and Bioeconomy | Strategies involving diversification of productive activities, alternative income sources, and bioeconomy-related initiatives. |
+| Ecosystem- and Nature-based Solutions | Adaptation strategies based on ecosystem processes, ecological restoration, and the use of nature to address climate-related impacts. |
+| Education, Social Participation and Epistemic Justice | Strategies involving education, knowledge exchange, community participation, recognition of traditional knowledge, and epistemic justice. |
+| Governance, Public Policy and Planning | Strategies involving institutional arrangements, public policies, territorial planning, and governance mechanisms. |
+| Infrastructure, Technology, and Monitoring | Strategies involving infrastructure, technological resources, environmental monitoring, and information systems. |
+| Public Health and Well-being | Strategies addressing health protection, healthcare, and community well-being in response to climate-related impacts. |
+| Territorial Rights and Climate Justice | Strategies involving territorial recognition, land rights, protection of traditional territories, and climate justice. |
+
+### 5. Adaptation strategy classes
+
+The `Class` variable groups adaptation strategies into three broad analytical dimensions:
+
+| Class | Description |
+|---|---|
+| Institutional | Strategies involving governance arrangements, public policies, institutional coordination, planning, and formal mechanisms for addressing climate-related challenges. |
+| Physical | Strategies involving infrastructure, technology, environmental interventions, ecosystem management, and material measures to reduce climate-related vulnerability. |
+| Social | Strategies involving community organization, education, participation, traditional knowledge, cultural practices, health, and social responses to climate-related impacts. |
+
+### 6. Data structure and analytical considerations
+
+The spreadsheet contains multiple records associated with the same article. This structure reflects the thematic complexity of the studies and the fact that individual articles may address multiple climate-related impacts and adaptation strategies.
+
+Repeated DOI values may occur for the following reasons:
+
+1. An article may address multiple impact categories.
+2. An article may describe multiple adaptation strategy categories.
+3. An article may be retrieved through both Scopus and SciELO.
+
+Consequently, the number of spreadsheet records should not be interpreted as the total number of unique articles included in the review.
+
+For analytical purposes, articles were considered individually. Records associated with the same article were grouped using the DOI to prevent duplicate counting when calculating article-level frequencies and descriptive statistics.
+
+The thematic categories represent an inductive classification developed from the qualitative synthesis of the selected studies. Individual articles may therefore be associated with multiple impact and adaptation categories.
+
+### 7. Data interpretation and reuse
+
+The descriptive fields contain information extracted and synthesized from the selected scientific publications. The categorical variables represent the analytical classification applied in this systematic review.
+
+Researchers reusing this dataset should consider the distinction between individual records, thematic classifications, and unique articles when conducting quantitative or qualitative analyses.
+
+For bibliographic identification and article-level analyses, the DOI should be used to identify records referring to the same publication, where available.
